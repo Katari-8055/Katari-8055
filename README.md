@@ -3,15 +3,7 @@
 
 ### Software Developer | Backend & Full Stack | GenAI & Agentic AI
 
-I'm a B.Tech student at **NIT Rourkela (2027)** passionate about building scalable backend systems, full-stack applications, and AI-powered products.
-
-- 💼 **Ex-Software Development Intern @ Skite 360**
-- 🔭 Building scalable backend systems, REST APIs, and AI-powered applications.
-- 🤖 Exploring Agentic AI, RAG pipelines, LangGraph, MCP, and secure Text-to-SQL.
-- 🌱 Currently exploring system design, AI engineering, and cloud technologies.
-- 🌐 Open Source Contributor at **Webpack** with 13+ merged PRs.
-- 💬 Ask me about Backend Development, REST APIs, PostgreSQL, System Design, and Agentic AI.
-- ⚡ Solved **700+ DSA problems** across LeetCode and Codeforces.
+I'm a B.Tech student at **NIT Rourkela (2027)** and a passionate Software Developer with experience in building scalable backend systems, full-stack applications, and AI-powered products. Previously worked as a **Software Development Intern at Skite 360** and contributed to **Webpack** as an open-source contributor. I enjoy working with technologies like JavaScript, Python, Node.js, React, FastAPI, PostgreSQL, and Docker, while exploring **Generative AI, Agentic AI, RAG, LangGraph, and MCP**. I continuously strive to strengthen my problem-solving skills and build reliable, impactful products.
 
 ---
 
